@@ -8,7 +8,7 @@
 
 `index.html` 을 브라우저(Chrome/Edge)로 열면 됩니다. 설치는 필요 없습니다.
 
-- 3D(Three.js)는 CDN에서 불러옵니다. 인터넷이 없으면 자동으로 **2D 탑뷰**로 실행됩니다.
+- 3D 부품(Three.js)은 `vendor/`에 들어 있어 인터넷 없이도 3D로 실행됩니다. 3D를 쓸 수 없는 브라우저에서는 자동으로 **2D 탑뷰**로 실행됩니다.
 - 로컬 서버로 열 때: `python -m http.server 5173` 후 http://localhost:5173
 
 ## 조작
